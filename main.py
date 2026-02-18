@@ -38,10 +38,13 @@ def get_password(website):
 
 while True:
     print(" --- PASSWORD SAVER ---")
-    choice = input("type 'add' to save, 'get to find , or q to quit:").lower()
+    choice = input("type 'add' to save, 'get' to find, 'hello' to greet, or 'q' to quit: ").lower()
 
     if choice == "q":
        break
+
+    elif choice == "hello":
+        print("Hello, World!")
 
     elif choice == "add":
         site = input("Website: ")
